@@ -1,0 +1,574 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.navbar-brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: whitesmoke;
+}
+
+.navbar {
+    background-color: rgb(29, 29, 83);
+    padding: 15px;
+}
+
+.nav-item .nav-link {
+    font-size: 18px;
+    font-weight: 300;
+    color: white;
+
+}
+
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.navbar-toggler {
+    border: 1px solid white;
+}
+
+ .navbar-toggler .fa-bars{
+    font-size: 30px;
+    font-weight: bold;
+    color: whitesmoke;
+ }
+
+/* employee navbar */
+
+.employe_header {
+    height: 400px;
+    text-align: center;
+}
+
+.employe_header h1 {
+    font-size: 15;
+    font-weight: 400;
+    background-color: rgb(29, 29, 83);
+    color: whitesmoke;
+    padding: 5%;
+}
+
+/* employee create request */
+
+.employe-req {
+    background-color: rgb(29, 29, 83);
+    border-radius: 10px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    padding: 5%;
+    margin: 10%;
+}
+
+.create-request {
+    text-align: center;
+}
+
+.create-request h1 {
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(222, 222, 238);
+}
+
+.create-request p {
+    font-size: 15px;
+    color: whitesmoke;
+}
+
+.employe-req form label {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.employe-req form input,
+.employe-req form select,
+.employe-req form textarea {
+    font-size: 14px;
+    border-radius: 6px;
+    border: none;
+    padding: 10px;
+}
+
+.employe-req form input:focus,
+.employe-req form select:focus,
+.employe-req form textarea:focus {
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+    outline: none;
+}
+
+.employe-req form button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    background-color: whitesmoke;
+    color: rgb(29, 29, 83);
+}
+
+.employe-req form button:hover {
+    opacity: 0.9;
+}
+
+
+/* Back Button */
+
+.back-btn {
+    margin-top: 25px;
+}
+
+.bkbtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgb(29, 29, 83);
+    color: white;
+    text-decoration: none;
+    border-radius: 50%;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.bkbtn:hover {
+    background-color: #0c3079;
+    color: white;
+    transform: translateX(-3px);
+}
+
+
+/* Employee Profile */
+
+.profile {
+    text-align: center;
+}
+
+.profile h1 {
+    font-size: 25px;
+    font-weight: bold;
+    color: rgb(29, 29, 83);
+}
+
+.profile p {
+    font-size: 20px;
+    color: black;
+}
+
+/* edit employee profile page */
+
+.edit-profile-employe {
+    margin: 10%;
+    background-color: rgb(29, 29, 83);
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    padding: 5%;
+}
+
+.edit-employe {
+    text-align: center;
+}
+
+.edit-employe h2 {
+    font-size: 25px;
+    font-weight: bold;
+    color: whitesmoke;
+}
+
+.edit-employe p {
+    font-size: 20px;
+    color: rgb(222, 222, 238);
+}
+
+form label {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+form input {
+    font-size: 14px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+}
+
+form input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+}
+
+form button:hover {
+    opacity: 0.9;
+}
+
+/* change password */
+
+.change-password {
+    margin: 10%;
+    background-color: rgb(29, 29, 83);
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    padding: 5%;
+}
+
+.password{
+    text-align: center;
+}
+
+.password h2{
+  font-size: 25px;
+  font-weight: bold;
+  color: whitesmoke;
+}
+
+.password p{
+    font-size: 20px;
+    color: whitesmoke;
+}
+
+
+/* admin employee request */
+
+.manage-employe-request{
+    text-align: center;
+    margin: 5%;
+}
+
+.manage-employe-request h2{
+     font-size: 25px;
+    font-weight: bold;
+    color: rgb(29, 29, 83);
+}
+.manage-employe-request p{
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+}
+
+
+/* overview page design */
+
+.overview{
+    text-align: center;
+    margin: 5%;
+}
+
+.overview h2{
+    font-size: 25px;
+    font-weight: bold;
+    color: rgb(29, 29, 83);
+}
+
+.overview p{
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+}
+
+
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 25px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Card Title */
+
+.card-title {
+    background-color: rgb(29, 29, 83);
+    padding: 18px;
+    margin: 0;
+    text-align: center;
+}
+
+.card-title h3 {
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0;
+}
+
+
+/* Card Body */
+
+.card-body {
+    background-color: #f5f7fa;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    color: rgb(29, 29, 83);
+}
+
+
+/* login design */
+
+/* Login */
+
+.form_design {
+    margin-top: 70px;
+    margin-bottom: 50px;
+}
+
+.login-box {
+    background-color: rgb(29, 29, 83);
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.login-box h2 {
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.login-box p {
+    text-align: center;
+    color: #ddd;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.login-box label {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.login-box input {
+    padding: 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+}
+
+.login-box input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.login-box button:hover {
+    opacity: 0.9;
+}
+
+
+/* Add Employee */
+
+.add_employee {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 25px;
+}
+
+.add_employee h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: rgb(29, 29, 83);
+}
+
+.add_employee p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+/* Form */
+
+.add_employee + form {
+    background-color: rgb(29, 29, 83);
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.add_employee + form label {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.add_employee + form input {
+    font-size: 14px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+}
+
+.add_employee + form input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+}
+
+.add_employee + form button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+}
+
+.add_employee + form button:hover {
+    opacity: 0.9;
+}
+
+
+/* View Employee Button */
+
+.view_data {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.view_data a {
+    font-size: 14px;
+    padding: 9px 18px;
+    border-radius: 6px;
+}
+
+
+/* Manage Service Request */
+
+.manage-request {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 25px;
+}
+
+.manage-request h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: rgb(29, 29, 83);
+}
+
+.manage-request p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+/* Form */
+
+.col-xl-6 > form {
+    background-color: rgb(29, 29, 83);
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    margin-bottom: 40px;
+}
+
+.col-xl-6 > form label {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.col-xl-6 > form input,
+.col-xl-6 > form textarea,
+.col-xl-6 > form select {
+    font-size: 14px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+}
+
+.col-xl-6 > form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.col-xl-6 > form input:focus,
+.col-xl-6 > form textarea:focus,
+.col-xl-6 > form select:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+}
+
+.col-xl-6 > form button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+}
+
+.col-xl-6 > form button:hover {
+    opacity: 0.9;
+}
+
+
+.foot{
+    margin-top: 10%;
+
+}
+
+.foot-bg{
+    padding: 1%;
+    background-color: rgb(29, 29, 83);
+}
+.foot-text{
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: rgb(29, 29, 83);
+}
+.foot-text a{
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+.admin-view-emply{
+    margin-bottom: 12%;
+}
+.empolye-my-req{
+    margin-bottom: 13%;
+}
+.employe-profile{
+    margin-bottom: 8%;
+}
