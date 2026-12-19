@@ -1,5 +1,3 @@
-# employee-service-portal
-Employee Service Portal built using PHP, MySQL and PDO.
 # Employee Service Portal
 
 **Technologies:** PHP, MySQL, PDO, HTML, CSS, Bootstrap
